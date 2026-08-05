@@ -1,6 +1,14 @@
 # CSS Explorer
 
+[![Visual Studio Marketplace](https://vsmarketplacebadges.dev/version-short/JulienMarpault.CSSExplorerVS.svg?style=for-the-badge&colorA=6E6E6E&colorB=8257C8)](https://marketplace.visualstudio.com/items?itemName=JulienMarpault.CSSExplorerVS)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/JulienMarpault.CSSExplorerVS.svg?style=for-the-badge&colorA=6E6E6E&colorB=8257C8)](https://marketplace.visualstudio.com/items?itemName=JulienMarpault.CSSExplorerVS)
+
 A Visual Studio extension providing CSS custom property tooling: **Go to Definition (F12)**, **inline color swatches**, **syntax highlighting**, and **hover tooltips** with resolved value chains. Compatible with **Visual Studio 2022** and **Visual Studio 2026**.
+
+> [!TIP]
+> ### [Install CSS Explorer from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JulienMarpault.CSSExplorerVS)
+>
+> One click, no configuration, no Node.js dependency.
 
 ## Why?
 
@@ -33,6 +41,10 @@ Visual Studio ships with a built-in CSS Language Server that provides IntelliSen
 ## Installation
 
 ### From the Visual Studio Marketplace
+
+**[marketplace.visualstudio.com/items?itemName=JulienMarpault.CSSExplorerVS](https://marketplace.visualstudio.com/items?itemName=JulienMarpault.CSSExplorerVS)**
+
+Or from inside the IDE:
 
 1. Open Visual Studio
 2. Go to **Extensions > Manage Extensions**
