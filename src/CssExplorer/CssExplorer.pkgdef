@@ -1,0 +1,15 @@
+; Package registration
+[$RootKey$\Packages\{5b8f3a2e-1c4d-4e6f-9a7b-8c2d1e3f4a5b}]
+@="CssExplorerPackage"
+"InprocServer32"="$WinDir$\SYSTEM32\MSCOREE.DLL"
+"Class"="CssExplorer.CssExplorerPackage"
+"CodeBase"="$PackageFolder$\CssExplorer.dll"
+"AllowsBackgroundLoad"=dword:00000001
+
+; AutoLoad when solution is fully loaded
+[$RootKey$\AutoLoadPackages\{10534154-102d-46e2-ade0-4fd8ee20e459}]
+"{5b8f3a2e-1c4d-4e6f-9a7b-8c2d1e3f4a5b}"=dword:00000002
+
+; Binding paths for MEF discovery
+[$RootKey$\BindingPaths\{5b8f3a2e-1c4d-4e6f-9a7b-8c2d1e3f4a5b}]
+"$PackageFolder$"=""
